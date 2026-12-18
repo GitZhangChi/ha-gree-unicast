@@ -45,3 +45,7 @@ HA_IMAGE=ghcr.io/home-assistant/home-assistant:2026.12.2 \
 ## 许可
 
 本工具采用 [GPL-3.0](LICENSE)。运行时读取的 [greeclimate](https://github.com/cmroche/greeclimate) 源码遵循上游许可证。参阅 [Home Assistant Gree Climate 文档](https://www.home-assistant.io/integrations/gree/)。
+
+## 相关说明
+
+同一容器若还遇到 Apple TV 指定地址发现失败，可单独参考 [pyatv 单播对照与适配](docs/apple-tv.md)。
