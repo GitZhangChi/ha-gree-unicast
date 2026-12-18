@@ -5,3 +5,4 @@ discovery.py
 gree-local/
 compose*.yaml
 *.log
+pyatv-unicast.py
