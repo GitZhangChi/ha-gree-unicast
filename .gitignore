@@ -1,0 +1,7 @@
+__pycache__/
+.venv/
+.env
+discovery.py
+gree-local/
+compose*.yaml
+*.log
